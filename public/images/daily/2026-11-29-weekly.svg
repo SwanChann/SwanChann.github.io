@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" viewBox="0 0 780 340" role="img" aria-labelledby="title desc">
+<title id="title">RoboEvo²：两类更新一起做，仿真混合执行表现更好</title><desc id="desc">表 3，LIBERO-PRO 第三轮。只更新框架 46.1%，只更新策略 49.0%，共同更新 68.3%。</desc>
+<rect width="780" height="340" rx="20" fill="#f2f7fa"/>
+<g font-family="system-ui, sans-serif" fill="#162c3d"><text x="36" y="45" font-size="26" font-weight="700">RoboEvo²｜第三轮混合执行</text><text x="36" y="75" font-size="17">LIBERO-PRO 仿真成功率｜同一轮、同一指标</text>
+<line x1="193" x2="193" y1="105" y2="271" stroke="#c3d4df"/><text x="193" y="298" font-size="15" text-anchor="middle">0%</text>
+<line x1="324.25" x2="324.25" y1="105" y2="271" stroke="#c3d4df"/><text x="324.25" y="298" font-size="15" text-anchor="middle">25%</text>
+<line x1="455.5" x2="455.5" y1="105" y2="271" stroke="#c3d4df"/><text x="455.5" y="298" font-size="15" text-anchor="middle">50%</text>
+<line x1="586.75" x2="586.75" y1="105" y2="271" stroke="#c3d4df"/><text x="586.75" y="298" font-size="15" text-anchor="middle">75%</text>
+<line x1="718" x2="718" y1="105" y2="271" stroke="#c3d4df"/><text x="718" y="298" font-size="15" text-anchor="middle">100%</text>
+<text x="36" y="136" font-size="18">只更新框架</text><rect x="193" y="114" width="242.025" height="29" fill="#357394" rx="4"/><text x="447.025" y="135" font-size="18" font-weight="700">46.1%</text>
+<text x="36" y="188" font-size="18">只更新策略</text><rect x="193" y="166" width="257.25" height="29" fill="#357394" rx="4"/><text x="462.25" y="187" font-size="18" font-weight="700">49.0%</text>
+<text x="36" y="240" font-size="18">共同更新</text><rect x="193" y="218" width="358.575" height="29" fill="#08775c" rx="4"/><text x="563.575" y="239" font-size="18" font-weight="700">68.3%</text>
+<text x="36" y="323" font-size="15">数据：RoboEvo² 预印本表 3；不代表真机成功率。</text></g></svg>
