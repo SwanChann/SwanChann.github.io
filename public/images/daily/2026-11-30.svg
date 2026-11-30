@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="280" viewBox="0 0 780 280" role="img" aria-label="机器人新闻的三种证据">
+<rect width="780" height="280" rx="22" fill="#101a2b"/>
+<g font-family="system-ui, 'Noto Sans SC', sans-serif">
+<text x="34" y="48" fill="#f4f7fb" font-size="25" font-weight="700">机器人新闻：三种证据，三个问题</text>
+<g transform="translate(34 77)"><rect width="226" height="145" rx="14" fill="#203450"/><rect x="16" y="18" width="7" height="28" rx="3" fill="#7dd3fc"/><text x="34" y="39" font-size="18" fill="#bfe8ff">产品发布</text><text x="17" y="83" font-size="22" font-weight="700" fill="#fff">Walker S3</text><text x="17" y="117" font-size="16" fill="#dce7f3">公开了哪些规格？</text></g>
+<g transform="translate(277 77)"><rect width="226" height="145" rx="14" fill="#203450"/><rect x="16" y="18" width="7" height="28" rx="3" fill="#f9c77b"/><text x="34" y="39" font-size="18" fill="#ffe1ab">原型报道</text><text x="17" y="83" font-size="22" font-weight="700" fill="#fff">三星人形原型</text><text x="17" y="117" font-size="16" fill="#dce7f3">展示了什么任务？</text></g>
+<g transform="translate(520 77)"><rect width="226" height="145" rx="14" fill="#203450"/><rect x="16" y="18" width="7" height="28" rx="3" fill="#86efac"/><text x="34" y="39" font-size="18" fill="#b8f8cc">厂商部署披露</text><text x="17" y="83" font-size="22" font-weight="700" fill="#fff">X30 工厂巡检</text><text x="17" y="117" font-size="16" fill="#dce7f3">现场覆盖哪些点位？</text></g>
+<text x="34" y="253" fill="#b5c7dc" font-size="15">新闻分类示意，不代表实测表现或成熟度排名。</text>
+</g></svg>
