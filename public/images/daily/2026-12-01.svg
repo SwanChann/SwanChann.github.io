@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="286" viewBox="0 0 780 286" role="img" aria-label="两种机器人闭环设计">
+<rect width="780" height="286" rx="23" fill="#111c2d"/>
+<g font-family="system-ui,'Noto Sans SC',sans-serif">
+<text x="36" y="48" fill="#f6f9ff" font-size="25" font-weight="700">两种机器人闭环，分别纠正什么？</text>
+<rect x="36" y="70" width="708" height="83" rx="13" fill="#203552"/>
+<rect x="36" y="166" width="708" height="83" rx="13" fill="#203552"/>
+<text x="55" y="102" fill="#a5e7ff" font-size="20" font-weight="700">COMPASS</text>
+<text x="55" y="130" fill="#f5f8ff" font-size="17">任务与场景 → 编译任务约束 → 筛选或纠正候选动作</text>
+<text x="55" y="198" fill="#a8f1c6" font-size="20" font-weight="700">Metric-VLA</text>
+<text x="55" y="226" fill="#f5f8ff" font-size="17">执行动作 → 跟踪物体位姿 → 用剩余误差决定下一段动作</text>
+<text x="36" y="271" fill="#b5c7d9" font-size="14">根据两篇预印本绘制；不比较跨任务成功率。</text>
+</g></svg>
