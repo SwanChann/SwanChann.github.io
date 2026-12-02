@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="302" viewBox="0 0 760 302" role="img" aria-labelledby="title desc">
+<title id="title">MuJoCo 4.1.0 CPU stepping speed</title><desc id="desc">x86-64 official benchmarks. G1 with hands: 1.3x; ALOHA: 2.1x; Shadow Hand: 2.2x. Bars start at zero.</desc>
+<rect width="760" height="302" rx="20" fill="#112837"/>
+<g font-family="system-ui, sans-serif" fill="#f5fbff"><text x="28" y="46" font-size="26" font-weight="700">MuJoCo 4.1.0 · CPU stepping</text><text x="28" y="72" font-size="16" fill="#bad1df">Official x86-64 benchmark · approximate speedup</text>
+<g font-size="20"><text x="28" y="121">G1 with hands</text><text x="28" y="174">ALOHA</text><text x="28" y="227">Shadow Hand</text></g>
+<path d="M205 98v141" stroke="#a8c1cf"/><path d="M405 98v141" stroke="#aacadb" stroke-dasharray="4 4" opacity=".55"/>
+<g fill="#65d9ce"><rect x="205" y="101" width="260" height="24" rx="4"/><rect x="205" y="154" width="420" height="24" rx="4"/><rect x="205" y="207" width="440" height="24" rx="4"/></g>
+<g font-size="19" font-weight="700"><text x="475" y="121">1.3×</text><text x="635" y="174">2.1×</text><text x="655" y="227">2.2×</text></g>
+<g font-size="13" fill="#bad1df"><text x="200" y="254">0</text><text x="391" y="254">1.0×</text><text x="28" y="280">Source: MuJoCo 4.1.0 release notes. Physics stepping, not total training speed.</text></g></g></svg>
