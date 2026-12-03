@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-labelledby="title desc">
+<title id="title">能加载，不等于能操作</title><desc id="desc">RoboSimReady 45 分钟评测，MuJoCo 与 Isaac Sim 的最高综合分为 43 与 42，房间交互子项最高分为 13 与 29，均以 100 分为满分。</desc>
+<rect width="760" height="420" rx="24" fill="#0d1b2b"/>
+<g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#f5f8ff">
+<text x="40" y="62" font-size="36" font-weight="700">能加载，不等于能操作</text>
+<text x="40" y="103" font-size="21" fill="#bdcde2">RoboSimReady · 45 分钟评测 · 最高分（满分 100）</text>
+<rect x="41" y="126" width="14" height="14" rx="4" fill="#68c6ff"/><text x="64" y="139" font-size="20">MuJoCo</text>
+<rect x="191" y="126" width="14" height="14" rx="4" fill="#8ce4be"/><text x="214" y="139" font-size="20">Isaac Sim</text>
+<text x="41" y="187" font-size="22" font-weight="600">综合分</text>
+<text x="41" y="285" font-size="22" font-weight="600">房间交互子项</text>
+<g fill="#243b54"><rect x="42" y="201" width="600" height="16" rx="8"/><rect x="42" y="228" width="600" height="16" rx="8"/><rect x="42" y="299" width="600" height="16" rx="8"/><rect x="42" y="326" width="600" height="16" rx="8"/></g>
+<g fill="#68c6ff"><rect x="42" y="201" width="258" height="16" rx="8"/><rect x="42" y="299" width="78" height="16" rx="8"/></g>
+<g fill="#8ce4be"><rect x="42" y="228" width="252" height="16" rx="8"/><rect x="42" y="326" width="174" height="16" rx="8"/></g>
+<g font-size="19" font-weight="700"><text x="312" y="217">43</text><text x="306" y="244">42</text><text x="132" y="315">13</text><text x="228" y="342">29</text></g>
+<text x="41" y="392" font-size="17" fill="#bdcde2">编辑制图 · 来源：RoboSimReady §5，四项均为评分，不是成功率</text>
+</g></svg>
