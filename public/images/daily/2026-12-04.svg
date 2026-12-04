@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" role="img" aria-labelledby="t d">
+<title id="t">RoboTwin 2.0 Hard：不同动作头下的骨干对照</title>
+<desc id="d">OFT：Molmo3-4B 28.7%，Qwen3.5-4B 16.3%。π₀ 式：25.0% 对 20.5%。来源 Ai2 技术报告表 7 和 50。</desc>
+<rect width="760" height="336" rx="20" fill="#f2f6fb"/>
+<g font-family="system-ui, sans-serif" fill="#142436">
+<text x="34" y="50" font-size="30" font-weight="700">RoboTwin 2.0 Hard</text>
+<text x="34" y="80" font-size="19" fill="#41536a">仿真任务成功率 · Ai2 作者实验</text>
+<rect x="34" y="105" width="18" height="13" rx="3" fill="#2563a8"/><text x="61" y="118" font-size="17">Molmo3-4B</text>
+<rect x="212" y="105" width="18" height="13" rx="3" fill="#61778f"/><text x="239" y="118" font-size="17">Qwen3.5-4B</text>
+<path d="M168 140V286 M318 140V286 M468 140V286 M618 140V286" stroke="#cbd6e2" stroke-dasharray="4 5"/>
+<text x="34" y="173" font-size="19" font-weight="650">OFT</text>
+<rect x="168" y="143" width="430.5" height="19" rx="5" fill="#2563a8"/><text x="609" y="158" font-size="18" font-weight="650">28.7%</text>
+<rect x="168" y="171" width="244.5" height="19" rx="5" fill="#61778f"/><text x="423" y="186" font-size="18" font-weight="650">16.3%</text>
+<text x="34" y="246" font-size="19" font-weight="650">π₀ 式</text>
+<rect x="168" y="216" width="375" height="19" rx="5" fill="#2563a8"/><text x="553" y="231" font-size="18" font-weight="650">25.0%</text>
+<rect x="168" y="244" width="307.5" height="19" rx="5" fill="#61778f"/><text x="486" y="259" font-size="18" font-weight="650">20.5%</text>
+<g font-size="15" fill="#41536a" text-anchor="middle"><text x="168" y="304">0</text><text x="318" y="304">10%</text><text x="468" y="304">20%</text><text x="618" y="304">30%</text></g>
+<text x="34" y="324" font-size="14" fill="#41536a">来源：Ai2《Molmo 3》技术报告表 7、50；编辑制图</text>
+</g>
+</svg>
