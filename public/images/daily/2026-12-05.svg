@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="t d">
+<title id="t">Qwen4-35B-A3B 的三种参数口径</title>
+<desc id="d">约350亿主参数和205亿PLE嵌入，共约560亿；约38亿激活主参数属于350亿之内。示意不是显存测量。</desc>
+<rect width="760" height="270" rx="20" fill="#f2f6fb"/>
+<g font-family="system-ui,sans-serif" fill="#142436">
+<text x="36" y="51" font-size="30" font-weight="700">Qwen4-35B-A3B：参数怎么算</text>
+<text x="36" y="83" font-size="18" fill="#41536a">全部权重约 560 亿参数，条宽为近似比例</text>
+<rect x="36" y="112" width="687" height="52" rx="8" fill="#d5e4f4"/>
+<path d="M44 112H465V164H44Q36 164 36 156V120Q36 112 44 112Z" fill="#2563a8"/>
+<text x="57" y="145" font-size="22" fill="white" font-weight="650">主参数 约 350 亿</text>
+<text x="490" y="145" font-size="21" font-weight="650">PLE 嵌入 约 205 亿</text>
+<path d="M36 178v9h47v-9" fill="none" stroke="#2563a8" stroke-width="2"/>
+<path d="M83 187h25l8 12h13" fill="none" stroke="#2563a8" stroke-width="2"/>
+<text x="137" y="205" font-size="19" font-weight="650">约 38 亿主参数每 token 激活，已包含在 350 亿内</text>
+<text x="36" y="245" font-size="15" fill="#41536a">来源：Hugging Face 与 Qwen 团队合作发布文；编辑制图，非显存实测</text>
+</g>
+</svg>
