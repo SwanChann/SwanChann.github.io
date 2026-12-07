@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="295" viewBox="0 0 760 295" role="img" aria-labelledby="title desc">
+<title id="title">两条链路，分别验证</title><desc id="desc">机器人测试区分避障、接续与整程完成。大模型部署核对工具选择、图片输入与任务结果。编辑示意，非实测。</desc>
+<rect width="760" height="295" rx="20" fill="#101c2d"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="34" y="53" font-size="27" font-weight="700" fill="#f1f6ff">两条链路，分别验证</text>
+<rect x="34" y="80" width="692" height="77" rx="12" fill="#1d3b40"/>
+<text x="53" y="112" font-size="19" font-weight="700" fill="#9ce6d0">机器人赛场</text>
+<text x="53" y="138" font-size="17" fill="#effff9">避开障碍</text><text x="171" y="138" font-size="17" fill="#9ce6d0">→</text><text x="211" y="138" font-size="17" fill="#effff9">接回原任务</text><text x="348" y="138" font-size="17" fill="#9ce6d0">→</text><text x="386" y="138" font-size="17" fill="#effff9">无接管完成</text>
+<rect x="34" y="172" width="692" height="77" rx="12" fill="#253659"/>
+<text x="53" y="204" font-size="19" font-weight="700" fill="#b8ceff">本地大模型服务</text>
+<text x="53" y="230" font-size="17" fill="#eff5ff">工具选择正确</text><text x="171" y="230" font-size="17" fill="#b8ceff">＋</text><text x="211" y="230" font-size="17" fill="#eff5ff">图像完整传入</text><text x="348" y="230" font-size="17" fill="#b8ceff">→</text><text x="386" y="230" font-size="17" fill="#eff5ff">再比较任务结果</text>
+<text x="34" y="275" font-size="13" fill="#c8d5ea">编辑示意 · 非实测 · 2026-12-07</text>
+</g></svg>
