@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+<title id="title">从未来画面到机器人动作</title>
+<desc id="desc">从视觉目标到动作再到真机结果。分别核查计划是否可执行，以及运行时是否需要纠错或人工接管。</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102437"/><stop offset="1" stop-color="#172b4a"/></linearGradient><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#75d6c2"/></marker></defs>
+<rect width="960" height="360" rx="22" fill="url(#bg)"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#f2f8ff">
+<text x="43" y="44" font-size="15" fill="#8de5d2">AI 日报  /  2026.12.08</text>
+<text x="40" y="94" font-size="34" font-weight="700">从未来画面到机器人动作</text>
+<g fill="#233d57" stroke="#4f758a"><rect x="42" y="140" width="236" height="104" rx="14"/><rect x="362" y="140" width="236" height="104" rx="14"/><rect x="682" y="140" width="236" height="104" rx="14"/></g>
+<g text-anchor="middle" font-size="23" font-weight="700"><text x="160" y="181">看见目标</text><text x="480" y="181">生成动作</text><text x="800" y="181">真机执行</text></g>
+<g text-anchor="middle" font-size="16" fill="#ccdeeb"><text x="160" y="215">一帧未来图像或一段视频</text><text x="480" y="215">全身动作或末端指令</text><text x="800" y="215">完成、纠错或接管</text></g>
+<path d="M288 192h60m260 0h60" fill="none" stroke="#75d6c2" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="43" y="294" font-size="17" fill="#8de5d2">分别验证：</text><text x="150" y="294" font-size="17">生成的计划能否执行？  执行中第一次在哪失误？</text>
+<text x="43" y="328" font-size="14" fill="#afc4d7">原创编辑示意图 · 不是设备照片或性能对照</text>
+</g></svg>
