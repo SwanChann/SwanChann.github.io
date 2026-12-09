@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+<title id="title">视觉策略跨环境失效：拆成两次对照</title>
+<desc id="desc">先固定场景状态对比观测，再固定动作序列对比运动与接触。原创示意图，不代表实测数据。</desc>
+<rect width="960" height="360" rx="22" fill="#102a32"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#f3fafa">
+<text x="47" y="45" font-size="15" fill="#9fddcc">AI 日报  /  2026.12.09</text>
+<text x="45" y="95" font-size="34" font-weight="700">视觉策略跨环境失效：拆成两次对照</text>
+<rect x="46" y="130" width="418" height="143" rx="15" fill="#1b414b" stroke="#6f9aa1"/>
+<rect x="495" y="130" width="418" height="143" rx="15" fill="#284047" stroke="#98a58a"/>
+<text x="70" y="170" font-size="23" font-weight="700">① 固定状态，看观测</text>
+<text x="70" y="209" font-size="18" fill="#cbe8e5">同一场景与姿态 → 两边相机画面</text>
+<text x="70" y="239" font-size="17" fill="#cbe8e5">检查相机、裁剪、单位和策略输出</text>
+<text x="519" y="170" font-size="23" font-weight="700">② 固定指令，看运动</text>
+<text x="519" y="209" font-size="18" fill="#e3ead3">同一动作序列 → 两边执行轨迹</text>
+<text x="519" y="239" font-size="17" fill="#e3ead3">检查跟踪延迟、接触和物体运动</text>
+<text x="46" y="323" font-size="15" fill="#b7d2d5">原创编辑示意图 · 非实测对照</text>
+</g></svg>
