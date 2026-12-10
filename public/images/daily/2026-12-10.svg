@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="525" viewBox="0 0 1060 525" role="img" aria-labelledby="heading detail">
+<title id="heading">OfficeRL 编辑效果与 RoboRAS 仿真校准</title>
+<desc id="detail">OfficeRL 留出集严格成功率 21.6% 到 35.4%，整文件检查判零 19.5% 到 1.0%；RoboRAS 仿真参数约简后 Piper 左臂角度失配 12.31 到 4.70 毫弧度，右臂 20.46 到 6.75 毫弧度。</desc>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#182d40} .heading{font-size:31px;font-weight:700}.sub{font-size:17px;fill:#536b80}.panel{font-size:22px;font-weight:700}.row{font-size:17px;font-weight:600}.value{font-size:16px;font-weight:600}.legend{font-size:16px}.foot{font-size:15px;fill:#536b80}</style>
+<rect width="1060" height="525" rx="24" fill="#eef4f7"/>
+<text x="35" y="53" class="heading">从文件编辑到机器人仿真：两组改进如何量化</text>
+<text x="36" y="84" class="sub">AI 日报 · 2026.12.10 ｜ 两栏分别采用独立的零起点比例尺</text>
+<rect x="32" y="108" width="486" height="352" rx="16" fill="#fff"/>
+<rect x="542" y="108" width="486" height="352" rx="16" fill="#fff"/>
+<text x="56" y="147" class="panel">OfficeRL｜留出集（%）</text>
+<text x="566" y="147" class="panel">RoboRAS｜角度失配（mrad）</text>
+<circle cx="62" cy="182" r="6" fill="#8298b2"/><text x="75" y="188" class="legend">Qwen3.5-9B 基线</text><circle cx="265" cy="182" r="6" fill="#16735e"/><text x="278" y="188" class="legend">OfficeRL-9B</text>
+<circle cx="572" cy="182" r="6" fill="#8298b2"/><text x="585" y="188" class="legend">直接截取参数</text><circle cx="765" cy="182" r="6" fill="#16735e"/><text x="778" y="188" class="legend">RoboRAS / SAEP</text>
+<text x="56" y="231" class="row">严格成功率（越高越好）</text><text x="56" y="334" class="row">整文件检查判零（越低越好）</text>
+<text x="566" y="231" class="row">Piper 左臂（越低越好）</text><text x="566" y="334" class="row">Piper 右臂（越低越好）</text>
+<path d="M57 244v51 M57 347v51 M567 244v51 M567 347v51" stroke="#cad8df" stroke-width="2"/>
+<rect x="58" y="249" width="108" height="18" rx="5" fill="#8298b2"/><text x="175" y="263" class="value">21.6%</text><rect x="58" y="273" width="177" height="18" rx="5" fill="#16735e"/><text x="244" y="287" class="value">35.4%</text>
+<rect x="58" y="352" width="97.5" height="18" rx="5" fill="#8298b2"/><text x="164.5" y="366" class="value">19.5%</text><rect x="58" y="376" width="5" height="18" rx="5" fill="#16735e"/><text x="72" y="390" class="value">1.0%</text>
+<rect x="568" y="249" width="98.48" height="18" rx="5" fill="#8298b2"/><text x="675.48" y="263" class="value">12.31</text><rect x="568" y="273" width="37.6" height="18" rx="5" fill="#16735e"/><text x="614.6" y="287" class="value">4.70</text>
+<rect x="568" y="352" width="163.68" height="18" rx="5" fill="#8298b2"/><text x="740.6800000000001" y="366" class="value">20.46</text><rect x="568" y="376" width="54" height="18" rx="5" fill="#16735e"/><text x="631" y="390" class="value">6.75</text>
+<text x="56" y="432" class="foot">表 4(a)｜96 项留出任务</text><text x="566" y="432" class="foot">表 3｜仿真参数约简后的工作空间失配</text>
+<text x="36" y="496" class="foot">编辑部绘制｜论文作者报告的数据，非独立复测。</text>
+</svg>
