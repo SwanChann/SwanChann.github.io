@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 334" role="img" aria-labelledby="title desc">
+<title id="title">Newton 1.9 upgrade checks</title><desc id="desc">Physics and sensor changes, then replay the same actions before comparing policies.</desc>
+<rect width="900" height="334" rx="24" fill="#101b28"/>
+<g font-family="system-ui, sans-serif" fill="#f1f5f9">
+<text x="40" y="53" font-size="32" font-weight="700">Newton 1.9: what to check after upgrading</text>
+<rect x="40" y="83" width="390" height="130" rx="14" fill="#203247"/>
+<rect x="470" y="83" width="390" height="130" rx="14" fill="#203247"/>
+<text x="62" y="118" font-size="17" font-weight="700" fill="#99f6e4">PHYSICS</text>
+<text x="62" y="154" font-size="23">Rigid bodies + deformables</text>
+<text x="62" y="183" font-size="17" fill="#cbd5e1">MuJoCo 4.1 solver backend</text>
+<text x="492" y="118" font-size="17" font-weight="700" fill="#bfdbfe">OBSERVATION</text>
+<text x="492" y="154" font-size="23">Explicit solver observables</text>
+<text x="492" y="183" font-size="17" fill="#cbd5e1">Contacts and IMU</text>
+<path d="M235 213v20h215m215-20v20H450v14" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="40" y="247" width="820" height="55" rx="14" fill="#2b5056"/>
+<text x="450" y="282" text-anchor="middle" font-size="21" font-weight="600">Replay the same actions before comparing policies</text>
+</g></svg>
