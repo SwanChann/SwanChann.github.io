@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">从模型观察到物理验证</title><desc id="desc">三步示意：对齐视频日志，校验坐标接口，验证成功判据。</desc>
+<rect width="960" height="430" rx="28" fill="#111e25"/>
+<path d="M48 106H912" stroke="#38535a"/>
+<text x="48" y="51" fill="#8ae0c9" font-size="18" font-weight="700" letter-spacing="3" font-family="sans-serif">AI BRIEF / 12.12</text>
+<text x="48" y="91" fill="#f5f8ef" font-size="35" font-weight="700" font-family="system-ui, sans-serif">从模型观察到物理验证</text>
+<g font-family="system-ui, sans-serif" font-size="21">
+<rect x="48" y="135" width="272" height="224" rx="16" fill="#193339" stroke="#427d77"/>
+<rect x="344" y="135" width="272" height="224" rx="16" fill="#20333e" stroke="#537b95"/>
+<rect x="640" y="135" width="272" height="224" rx="16" fill="#35352d" stroke="#968451"/>
+<g fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 174H164V229H80Z M112 190l20 12-20 12z M182 183h103 M182 200h76 M182 217h99" stroke="#83e3ca"/>
+<path d="M388 226v-52m0 52h67m-67 0 31-27m57-13h106m-106 19h78m-78 19h93" stroke="#9dc9ee"/>
+<path d="M681 183l9 9 17-21m-26 42 25 17m0-17-25 17m52-46h144m-144 38h112" stroke="#e4cd8a"/>
+</g>
+<g fill="#f3f7f5" font-size="27" font-weight="700"><text x="76" y="282">01 录像与日志</text><text x="372" y="282">02 真机接口</text><text x="668" y="282">03 仿真判据</text></g>
+<g fill="#c5d4d4"><text x="76" y="316">定位首次偏差</text><text x="372" y="316">核对坐标与工具点</text><text x="668" y="316">成功、无动作、近失败</text></g>
+<text x="48" y="397" fill="#a7bfbf" font-size="18">编辑示意 · 不代表性能对比</text>
+</g>
+</svg>
