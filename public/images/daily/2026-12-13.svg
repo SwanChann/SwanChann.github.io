@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="292" viewBox="0 0 880 292" role="img" aria-labelledby="t d">
+<title id="t">具身智能与仿真基础设施，两项更新</title><desc id="d">左为 PyRUA-Coder 开放 API 和评测框架，右为 Warp 1.20.1 修复 Newton 相机的一类确定性渲染异常。</desc>
+<rect width="880" height="292" rx="24" fill="#122633"/>
+<g font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<text x="42" y="53" fill="#9ee1d4" font-size="17" letter-spacing="2">AI DAILY / 2026.12.13</text>
+<g stroke="#457983"><rect x="42" y="78" width="384" height="143" rx="14" fill="#1c3c49"/><rect x="454" y="78" width="384" height="143" rx="14" fill="#1c3c49"/></g>
+<g fill="#99dccc" font-size="16"><text x="63" y="112">01 / 具身智能</text><text x="475" y="112">02 / 仿真基础设施</text></g>
+<g fill="#f5f9f8" font-size="27" font-weight="700"><text x="63" y="157">PyRUA-Coder 1.0</text><text x="475" y="157">NVIDIA Warp 1.20.1</text></g>
+<g fill="#cae1dd" font-size="19"><text x="63" y="192">开放 API 与评测框架</text><text x="475" y="192">修复 Newton 相机渲染报错</text></g>
+<text x="42" y="263" fill="#a4bfbd" font-size="16">编辑示意图 · 不是性能对比</text>
+</g></svg>
