@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="322" viewBox="0 0 880 322" role="img" aria-labelledby="t d">
+<title id="t">从推理到独立验收</title><desc id="d">推理预算、仿真校准和独立验收三环节，分别测量成本、物理误差和停止状态。</desc>
+<rect width="880" height="322" rx="24" fill="#0d202b"/>
+<g font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<text x="42" y="58" fill="#8cdaca" font-size="17" letter-spacing="2">AI WEEKLY / 2026.12.13</text>
+<text x="42" y="104" fill="#eff8f5" font-size="33" font-weight="700">跑得更久，怎样证明做对了？</text>
+<g fill="#183643" stroke="#46757b"><rect x="42" y="138" width="236" height="112" rx="12"/><rect x="322" y="138" width="236" height="112" rx="12"/><rect x="602" y="138" width="236" height="112" rx="12"/></g>
+<path d="M285 193h27m-7-7 7 7-7 7m260-7h27m-7-7 7 7-7 7" fill="none" stroke="#8cdaca" stroke-width="3"/>
+<g fill="#f1f8f5" font-size="24" font-weight="700"><text x="64" y="181">01 推理预算</text><text x="344" y="181">02 仿真校准</text><text x="624" y="181">03 独立验收</text></g>
+<g fill="#c6dcd9" font-size="18"><text x="64" y="219">每题耗时、成本</text><text x="344" y="219">留出轨迹、误差</text><text x="624" y="219">首次达标、停止状态</text></g>
+<text x="42" y="291" fill="#9cbdbc" font-size="16">编辑示意图 · 不代表单一系统或性能比较</text>
+</g></svg>
