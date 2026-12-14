@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="296" viewBox="0 0 880 296" role="img" aria-labelledby="t d">
+<title id="t">从部署到推理的三项工程更新</title><desc id="d">PyRUA 适配 AMD 部署，Isaac Lab 接入 Warp 相机修复，llama.cpp 优化 OpenCL 预填充。</desc>
+<rect width="880" height="296" rx="24" fill="#12232f"/>
+<g font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<text x="40" y="54" fill="#a1e2cc" font-size="17" letter-spacing="2">AI DAILY / 2026.12.14</text>
+<text x="40" y="100" fill="#f6faf7" font-size="30" font-weight="700">本期：部署、仿真与推理</text>
+<g fill="#1c3a47" stroke="#507f86"><rect x="40" y="126" width="250" height="106" rx="13"/><rect x="315" y="126" width="250" height="106" rx="13"/><rect x="590" y="126" width="250" height="106" rx="13"/></g>
+<g fill="#f2f9f6" font-size="24" font-weight="700"><text x="60" y="165">PyRUA</text><text x="335" y="165">Isaac Lab / MuJoCo</text><text x="610" y="165">llama.cpp</text></g>
+<g fill="#c0dbd7" font-size="17"><text x="60" y="201">AMD 部署兼容</text><text x="335" y="201">相机补丁 / PGS 优化</text><text x="610" y="201">OpenCL 预填充</text></g>
+<text x="40" y="269" fill="#a5bdbb" font-size="15">编辑示意图 · 各项基准不可横向比较</text>
+</g></svg>
