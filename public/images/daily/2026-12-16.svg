@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" aria-labelledby="title desc">
+<title id="title">三个实验验收点</title><desc id="desc">模型判断要验证误判，标定要核对执行器顺序，遥操作要检查图像帧和时间戳。</desc>
+<rect width="960" height="345" rx="22" fill="#0c1729"/>
+<g font-family="system-ui, sans-serif"><text x="42" y="62" fill="#eef6ff" font-size="33" font-weight="700">分数、拟合、示范，各自怎么验收？</text>
+<g transform="translate(42 104)"><rect width="274" height="176" rx="15" fill="#182c43"/><text x="20" y="39" fill="#83d7ff" font-size="20">01　模型判断</text><text x="20" y="84" fill="#fff" font-size="26" font-weight="700">分数 → 独立标注</text><text x="20" y="130" fill="#bcd1e5" font-size="19">看漏判与误判</text></g>
+<g transform="translate(343 104)"><rect width="274" height="176" rx="15" fill="#193438"/><text x="20" y="39" fill="#96edc5" font-size="20">02　系统辨识</text><text x="20" y="84" fill="#fff" font-size="26" font-weight="700">日志 → 正确关节</text><text x="20" y="130" fill="#c4e5d8" font-size="19">核对执行器映射</text></g>
+<g transform="translate(644 104)"><rect width="274" height="176" rx="15" fill="#382c45"/><text x="20" y="39" fill="#e9bef8" font-size="20">03　示范录制</text><text x="20" y="84" fill="#fff" font-size="26" font-weight="700">相机 → 数据文件</text><text x="20" y="130" fill="#e1cfe8" font-size="19">核对帧数与时间戳</text></g>
+<text x="42" y="316" fill="#b7cbe1" font-size="17">AI 发展日报　2026-12-16　编辑示意</text></g></svg>
