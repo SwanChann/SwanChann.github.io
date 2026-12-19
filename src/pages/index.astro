@@ -4,11 +4,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteConfig } from '../config/site';
 import { now } from '../data/now';
 import { topics } from '../data/topics';
-import { getVisibleEntries, sortByRecent, toContentRecord } from '../utils/content';
+import { getPaperNotes, getVisibleEntries, sortByRecent, toContentRecord } from '../utils/content';
 import { withBase } from '../utils/paths';
 
 const writing = sortByRecent(await getVisibleEntries('writing'));
 const latestWriting = writing.slice(0, 5).map((entry) => toContentRecord('writing', entry));
+const latestPapers = (await getPaperNotes()).slice(0, 3)
+  .map((entry) => toContentRecord('notes', entry));
 const latestDaily = sortByRecent(await getVisibleEntries('daily'))
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3)
   .map((entry) => toContentRecord('daily', entry));
@@ -51,6 +53,14 @@ const profiles = siteConfig.socialLinks.filter((link) => !('placeholder' in link
         <a href={withBase('/writing/')}>全部文章 <span aria-hidden="true">→</span></a>
       </div>
       <CollectionList items={latestWriting} compact headingLevel={3} />
+    </section>
+
+    <section class="home-section" aria-labelledby="papers-heading">
+      <div class="section-heading">
+        <h2 id="papers-heading">论文研读</h2>
+        <a href={withBase('/papers/')}>全部研读 <span aria-hidden="true">→</span></a>
+      </div>
+      <CollectionList items={latestPapers} compact headingLevel={3} emptyMessage="暂无已发布的研读。" />
     </section>
 
     <section class="home-section" aria-labelledby="daily-heading">

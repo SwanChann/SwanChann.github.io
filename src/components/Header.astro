@@ -3,16 +3,18 @@ import { siteConfig } from '../config/site';
 import { withBase } from '../utils/paths';
 import ThemeToggle from './ThemeToggle.astro';
 
+type Props = { activePath?: string };
 const navigation = [
   ['文章分类', '/start-here/'],
   ['文章', '/writing/'],
+  ['论文研读', '/papers/'],
   ['AI 日报', '/daily/'],
   ['VLM 地图', '/vlm/'],
   ['项目', '/projects/'],
   ['关于', '/about/'],
 ] as const;
 
-const currentPath = Astro.url.pathname;
+const currentPath = Astro.props.activePath ? withBase(Astro.props.activePath) : Astro.url.pathname;
 const isActive = (path: string) => {
   const target = withBase(path);
   return path === '/' ? currentPath === target : currentPath.startsWith(target);

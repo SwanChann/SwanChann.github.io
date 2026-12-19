@@ -8,6 +8,11 @@
 - current_task: Public copy and article categories published; 42 live routes, RSS, Pagefind and 15 browser checks verified.
 - status: verified
 
+## Paper Reading 2026-12-19
+
+- Added 论文研读 at `/papers/`, separate from AI 日报. The homepage lists three recent papers. The archive offers topic filtering and a dedicated feed at `/papers/rss.xml`.
+- Existing published paper notes retain their URLs. New reviews use `npm run new:paper`, which creates a draft in Notes. No collection migration or scheduled publication.
+
 ## Public Copy Revision 2026-11-08
 
 - Public navigation, homepage and /start-here/ use 文章分类; route paths remain stable.

@@ -1,7 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import ContentLayout from '../../layouts/ContentLayout.astro';
-import { formatSubtype, getAllVisibleContent, getVisibleEntries, sortByRecent, toContentRecord } from '../../utils/content';
+import { formatSubtype, getAllVisibleContent, getPaperNotes, getVisibleEntries, sortByRecent, toContentRecord } from '../../utils/content';
 import { entrySlug } from '../../utils/paths';
 import { findRelatedContent } from '../../utils/related';
 
@@ -15,7 +15,10 @@ const { entry } = Astro.props;
 const { Content, headings } = await render(entry);
 const allContent = await getAllVisibleContent();
 const related = findRelatedContent(allContent, { collection: 'notes', id: entry.id, tags: entry.data.tags });
-const ordered = sortByRecent(await getVisibleEntries('notes'));
+const isPaper = entry.data.type === 'paper';
+const ordered = isPaper
+  ? await getPaperNotes()
+  : sortByRecent((await getVisibleEntries('notes')).filter((note) => note.data.type !== 'paper'));
 const index = ordered.findIndex((item) => item.id === entry.id);
 const previous = index < ordered.length - 1 ? toContentRecord('notes', ordered[index + 1]) : undefined;
 const next = index > 0 ? toContentRecord('notes', ordered[index - 1]) : undefined;
@@ -30,7 +33,8 @@ const next = index > 0 ? toContentRecord('notes', ordered[index - 1]) : undefine
   tags={entry.data.tags}
   status={entry.data.status}
   draft={entry.data.draft}
-  subtype={formatSubtype(entry.data.type)}
+  section={isPaper ? { label: '论文研读', path: '/papers/' } : undefined}
+  subtype={isPaper ? undefined : formatSubtype(entry.data.type)}
   body={entry.body ?? ''}
   headings={headings}
   related={related}

@@ -18,6 +18,7 @@ type ExternalLink = {
 
 type Props = {
   collection: ContentCollection;
+  section?: { label: string; path: string };
   title: string;
   description: string;
   date?: Date;
@@ -36,6 +37,7 @@ type Props = {
 
 const {
   collection,
+  section,
   title,
   description,
   date,
@@ -52,7 +54,7 @@ const {
   externalLinks = [],
 } = Astro.props;
 
-const label = collectionLabels[collection];
+const label = section?.label ?? collectionLabels[collection];
 const readingTime = estimateReadingTime(body);
 ---
 
@@ -63,6 +65,7 @@ const readingTime = estimateReadingTime(body);
   publishedTime={date}
   modifiedTime={updated}
   noindex={draft}
+  activePath={section?.path}
 >
   <div class="content-page">
     <article
@@ -70,7 +73,7 @@ const readingTime = estimateReadingTime(body);
       data-pagefind-body
       data-pagefind-filter={`section:${label}`}
     >
-      <a class="back-link" href={withBase(`/${collection}/`)}>← 返回{label}</a>
+      <a class="back-link" href={withBase(section?.path ?? `/${collection}/`)}>← 返回{label}</a>
       <header class="article-header">
         <div class="article-kicker">
           <span>{label}</span>

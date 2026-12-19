@@ -14,9 +14,10 @@ type Props = {
   publishedTime?: Date;
   modifiedTime?: Date;
   noindex?: boolean;
+  activePath?: string;
 };
 
-const props = Astro.props;
+const { activePath, ...props } = Astro.props;
 ---
 
 <!doctype html>
@@ -42,7 +43,7 @@ const props = Astro.props;
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳到主要内容</a>
-    <Header />
+    <Header activePath={activePath} />
     <main id="main-content">
       <slot />
     </main>

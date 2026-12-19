@@ -1,0 +1,76 @@
+---
+import ContentCard from '../../components/ContentCard.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPaperNotes, toContentRecord } from '../../utils/content';
+import { withBase } from '../../utils/paths';
+
+const papers = (await getPaperNotes()).map((entry) => toContentRecord('notes', entry));
+const topics = [...new Set(papers.flatMap((paper) => paper.tags))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
+const feed = withBase('/papers/rss.xml');
+---
+
+<BaseLayout title="论文研读" description="追踪具身智能与 AI 研究进展，结合研究动机、核心方法和实验结果，讨论论文结论的适用范围。">
+  <link slot="head" rel="alternate" type="application/rss+xml" title="论文研读" href={feed} />
+  <div class="page-shell">
+    <header class="page-header">
+      <p class="eyebrow">科研进展</p>
+      <h1>论文研读</h1>
+      <p>关注具身智能、视觉语言模型与 AI Agent。已有方法遇到了什么困难？作者改了哪一步？实验能否证明这一步有效？</p>
+    </header>
+
+    <div class="paper-tools">
+      {topics.length > 0 && (
+        <label id="paper-filter" hidden>
+          <span class="sr-only">按主题筛选论文研读</span>
+          <select>
+            <option value="">全部主题</option>
+            {topics.map((tag) => <option value={tag}>{tag}</option>)}
+          </select>
+        </label>
+      )}
+      <span aria-live="polite"><span id="paper-count">{papers.length}</span> 篇 · 最近更新在前</span>
+      <a href={feed}>订阅 RSS</a>
+    </div>
+
+    {papers.length > 0 ? (
+      <div class="card-list compact">
+        {papers.map((paper) => (
+          <div class="paper-entry" data-tags={JSON.stringify(paper.tags)}>
+            <ContentCard item={paper} />
+          </div>
+        ))}
+      </div>
+    ) : <p class="empty-state">暂无已发布的研读。</p>}
+  </div>
+</BaseLayout>
+
+<script>
+  const filter = document.querySelector<HTMLLabelElement>('#paper-filter');
+  const select = filter?.querySelector('select');
+  const count = document.querySelector('#paper-count');
+  if (filter && select && count) {
+    const entries = Array.from(document.querySelectorAll<HTMLElement>('.paper-entry'), (row) => ({
+      row, tags: JSON.parse(row.dataset.tags ?? '[]') as string[],
+    }));
+    const applyFilter = () => {
+      const tag = select.value;
+      let matches = 0;
+      for (const { row, tags } of entries) {
+        row.hidden = tag !== '' && !tags.includes(tag);
+        if (!row.hidden) matches++;
+      }
+      count.textContent = String(matches);
+    };
+    select.addEventListener('change', applyFilter);
+    applyFilter();
+    filter.hidden = false;
+  }
+</script>
+
+<style>
+  .page-header { margin-bottom: 1.6rem; }
+  .paper-tools { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); color: var(--text-muted); font-size: .85rem; }
+  .paper-tools select { max-width: 12rem; padding: .45rem .6rem; color: var(--text); font: inherit; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+  .paper-tools a { margin-left: auto; }
+  .paper-entry { padding-top: 1rem; border-bottom: 1px solid var(--border); min-width: 0; }
+</style>

@@ -186,6 +186,9 @@ img, svg, video { display: block; max-width: 100%; height: auto; }
 .prose th, .prose td { min-width: 7rem; padding: 0.7rem 0.85rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; overflow-wrap: normal; }
 .prose th { background: var(--surface-muted); font-weight: 600; }
 .vlm-detail .prose th, .vlm-detail .prose td { min-width: 8rem; }
+.prose .paper-figure { margin: 2rem 0; }
+.prose .paper-figure img { margin-inline: auto; }
+.prose .paper-figure figcaption { margin-top: .75rem; color: var(--text-muted); font-size: .85rem; line-height: 1.75; }
 .prose .vlm-figure { margin: 2rem 0; padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
 .prose .vlm-figure img { width: 100%; height: auto; border-radius: 0.25rem; }
 .prose .vlm-figure figcaption { margin-top: 0.8rem; font-size: 0.8rem; line-height: 1.7; color: var(--text-muted); }

@@ -85,6 +85,12 @@ export async function getVisibleEntries<C extends ContentCollection>(
   return entries.filter((entry) => isVisible(entry.data));
 }
 
+// The paper index is a view of Notes. Each article keeps its original URL.
+export async function getPaperNotes() {
+  const notes = await getVisibleEntries('notes');
+  return sortByRecent(notes.filter((entry) => entry.data.type === 'paper'));
+}
+
 export function contentDate(data: SharedData): Date | undefined {
   return data.updated ?? data.date ?? data.startDate;
 }

@@ -77,7 +77,7 @@ Astro 类型与内容检查
 
 网站采用以阅读为中心的纯色布局：参考 [Eugene Yan](https://eugeneyan.com/) 的主题导读与栏目分工，以及 [Lil’Log](https://lilianweng.github.io/) 的简洁文章列表、正文宽度与标题层次。浅色以白底为主，深色以炭灰为主；保留系统字体、搜索和主题切换。
 
-首页按“个人介绍 → 主题导读 → 最近文章 → AI 日报 → 此刻”组织。`/start-here/` 提供视觉语言模型、具身智能与导航、AI 与科研工作流三个入口；主题定义在 `src/data/topics.ts`，文章通过 collection 的公开条目及 tags 自动匹配，精选内容优先，不维护硬编码文章清单。笔记、研究、经验和标签可从导读及首页下方进入。
+首页按“个人介绍 → 主题导读 → 最近文章 → 论文研读 → AI 日报 → 此刻”组织。`/start-here/` 提供视觉语言模型、生成模型与推理、具身智能与导航、AI 与科研工作流四个入口；主题定义在 `src/data/topics.ts`，文章通过 collection 的公开条目及 tags 自动匹配，精选内容优先，不维护硬编码文章清单。笔记、研究、经验和标签可从导读及首页下方进入。
 
 文章页采用独立正文栏和桌面侧栏目录；窄屏目录默认折叠。VLM 首页先展示阅读路线与按领域分组的专题索引，再提供术语范围、模型信息流和研究方向。旧星海背景图片保留在仓库中，但不再加载或预加载。内容 schema 和已有 URL 保持不变。
 
@@ -101,6 +101,18 @@ Astro 类型与内容检查
 - `evergreen`：需要长期维护的核心知识页。
 
 状态只表达内容成熟度，不代表事实可信度或研究质量。研究结论仍需单独给出数据、方法和证据。
+
+## 论文研读
+
+[论文研读](https://swanchann.github.io/papers/) 按研究进展不定期更新。每篇聚焦一项工作，默认按最近更新排序。页面可按主题筛选，首页展示最近三篇，独立订阅源为 `/papers/rss.xml`。
+
+```bash
+npm run new:paper -- "论文简称与核心问题"
+```
+
+命令在 `src/content/notes/` 生成 `type: paper` 的草稿，正文来自 [研读模板](docs/content-templates/paper.md)。建议使用简短的英文文件名作为稳定链接，标题可在文件内单独修改。补充摘要、标签、论文及代码链接，核对主图与主实验的来源、数据和使用许可，再设为 `draft: false`。配图可放在 `public/images/papers/<slug>/`，直接放在 `notes/` 下的文章用 `../../images/papers/<slug>/` 引用。
+
+所有论文笔记保留唯一的 `/notes/<slug>/` 地址，自动收录到研读栏目、笔记、标签和搜索。修改时保留原始 `date`，调整 `updated`。日报和主文章 RSS 的范围不变。
 
 ## AI 日报与讨论整理
 
@@ -250,7 +262,7 @@ BASE_PATH=/personal-site
 - Now：`src/data/now.ts`
 - Selected Projects：Projects 中 `featured: true`
 - Latest Writing：最新公开 Writing
-- Recent Notes：最近更新的公开 Notes
+- 论文研读：最近更新的三篇公开论文笔记
 - 身份链接：`src/config/site.ts`
 
 因此添加内容不需要修改 `src/pages/index.astro`。

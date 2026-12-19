@@ -47,6 +47,7 @@ Astro 文件路由生成：
 /
 /writing/             /writing/[...slug]/
 /notes/               /notes/[...slug]/
+/papers/              /papers/rss.xml
 /projects/            /projects/[...slug]/
 /research/            /research/[...slug]/
 /vlm/                 /vlm/[...slug]/
@@ -60,6 +61,8 @@ Astro 文件路由生成：
 ```
 
 动态详情页的 `getStaticPaths()` 直接读取 collection，因此新增 Markdown 后自动生成 URL。`src/utils/paths.ts` 集中处理 `import.meta.env.BASE_URL`，确保 GitHub Pages 项目子路径可用。
+
+论文研读是 Notes 的专题索引。`getPaperNotes()` 复用可见性过滤与最近更新排序，只读取 `type: paper`，供首页、`/papers/`、独立 RSS 和论文间翻页使用。详情页仍由 `/notes/[...slug]/` 生成，栏目返回链接、导航高亮和 Pagefind 栏目标记指向论文研读。主题选项来自当前文章标签，浏览器端只做筛选，禁用脚本时仍可阅读完整列表。
 
 VLM 有独立知识导航而不是时间线索引：`src/pages/vlm/index.astro` 从 collection 读取专题卡片，`src/pages/vlm/[...slug].astro` 渲染 Markdown、目录、前后页和 `related` 链接。导航路径和系统链是少量稳定的学习路线数据；专题清单不硬编码在页面。Markdown 正文使用同级相对链接，Astro 构建后的根路径和 Pages 子路径均由 `scripts/check-vlm-links.py` 验证。VLM 暂不并入全站按日期排序的 `ContentRecord`，也不进入 Writing RSS；Pagefind 直接索引其详情正文。
 
@@ -80,6 +83,7 @@ Pagefind 扫描最终 HTML，将索引和 UI bundle 写入 `dist/pagefind/`。�
 - `src/components/SEO.astro` 统一生成 title、description、canonical、Open Graph、Twitter Card 和 article 时间。
 - canonical origin 来自 Astro `site`；GitHub Actions 可通过 `SITE_URL` repository variable 覆盖。
 - `src/pages/rss.xml.ts` 生成公开 Writing feed。
+- `src/pages/papers/rss.xml.ts` 只订阅论文研读，沿用笔记的永久链接和首发日期。
 - `src/pages/daily/rss.xml.ts` 生成独立日报 feed；空栏目输出零条 item。日报沿用生产 draft 过滤，进入标签、关联内容、Pagefind 和 sitemap。空栏目页面明确显示首期未发布，不生成虚构新闻。
 - `@astrojs/sitemap` 根据生产路由生成 sitemap，并自然排除未生成的 draft 路由。
 

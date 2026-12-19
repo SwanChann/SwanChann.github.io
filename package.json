@@ -11,6 +11,7 @@
     "preview": "astro preview",
     "new:writing": "node scripts/new-content.mjs writing",
     "new:note": "node scripts/new-content.mjs notes",
+    "new:paper": "node scripts/new-content.mjs paper",
     "new:project": "node scripts/new-content.mjs projects",
     "new:research": "node scripts/new-content.mjs research",
     "new:experience": "node scripts/new-content.mjs experience",
