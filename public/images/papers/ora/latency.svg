@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 529" width="840" height="529" role="img" aria-labelledby="ttl desc" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="ttl">动作块的中位时延没有反映全部波动</title><desc id="desc">B200  /  TensorRT-LLM  /  BF16 + DFlash2</desc>
+<rect x="0" y="0" width="840" height="529" rx="14" fill="#f7fafc"/>
+<text x="32" y="49" font-size="29" font-weight="700" text-anchor="start" fill="#172e46">动作块的中位时延没有反映全部波动</text>
+<text x="32" y="85" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">B200  /  TensorRT-LLM  /  BF16 + DFlash2</text>
+<line x1="78" y1="150" x2="78" y2="420" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="78" y="454" font-size="18" font-weight="500" text-anchor="middle" fill="#455e76">0</text>
+<line x1="255" y1="150" x2="255" y2="420" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="255" y="454" font-size="18" font-weight="500" text-anchor="middle" fill="#455e76">50</text>
+<line x1="432" y1="150" x2="432" y2="420" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="432" y="454" font-size="18" font-weight="500" text-anchor="middle" fill="#455e76">100</text>
+<line x1="609" y1="150" x2="609" y2="420" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="609" y="454" font-size="18" font-weight="500" text-anchor="middle" fill="#455e76">150</text>
+<line x1="786" y1="150" x2="786" y2="420" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="786" y="454" font-size="18" font-weight="500" text-anchor="middle" fill="#455e76">200 ms</text>
+<line x1="668" y1="144" x2="668" y2="420" stroke="#ad461d" stroke-width="2.7" stroke-dasharray="8 5"/>
+<text x="668" y="131" font-size="19" font-weight="600" text-anchor="middle" fill="#ad461d">166.7 ms 预算</text>
+<text x="44" y="167" font-size="21" font-weight="600" text-anchor="start" fill="#172e46">动作块 · 端到端   /   72 个样本</text>
+<text x="393" y="167" font-size="20" font-weight="650" text-anchor="start" fill="#245ea8">中位数 58.6 ms</text>
+<line x1="78" y1="230" x2="786" y2="230" stroke="#d3dfeb" stroke-width="1" />
+<circle cx="278.46" cy="196.93" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="279.56" cy="197.86" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="279.79" cy="198.79" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="280.68" cy="199.73" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="280.69" cy="200.66" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="281.14" cy="201.59" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="281.24" cy="202.52" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="281.35" cy="203.45" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="281.58" cy="204.38" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="281.60" cy="205.32" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="281.74" cy="206.25" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="281.95" cy="207.18" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.00" cy="208.11" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.11" cy="209.04" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.34" cy="209.97" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.46" cy="210.90" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.57" cy="211.84" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.64" cy="212.77" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.83" cy="213.70" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.84" cy="214.63" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.91" cy="215.56" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="282.95" cy="216.49" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="283.37" cy="217.42" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="283.50" cy="218.36" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="283.58" cy="219.29" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="283.66" cy="220.22" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="283.90" cy="221.15" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="283.96" cy="222.08" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="284.04" cy="223.01" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="284.13" cy="223.95" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="284.61" cy="224.88" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="284.61" cy="225.81" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="284.82" cy="226.74" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="284.97" cy="227.67" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="285.03" cy="228.60" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="285.42" cy="229.53" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="285.48" cy="230.47" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="285.68" cy="231.40" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="285.78" cy="232.33" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="285.87" cy="233.26" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="285.97" cy="234.19" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="286.16" cy="235.12" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="286.26" cy="236.05" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="286.55" cy="236.99" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="286.77" cy="237.92" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="286.78" cy="238.85" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="286.87" cy="239.78" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="287.05" cy="240.71" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="287.12" cy="241.64" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="287.20" cy="242.58" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="287.29" cy="243.51" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="287.48" cy="244.44" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="287.51" cy="245.37" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="287.71" cy="246.30" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="287.77" cy="247.23" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="288.58" cy="248.16" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="288.80" cy="249.10" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="289.13" cy="250.03" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="289.65" cy="250.96" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="289.73" cy="251.89" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="290.27" cy="252.82" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="290.32" cy="253.75" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="292.20" cy="254.68" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="297.26" cy="255.62" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="314.61" cy="256.55" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="362.39" cy="257.48" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="405.88" cy="258.41" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="453.83" cy="259.34" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="481.85" cy="260.27" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="555.29" cy="261.21" r="4" fill="#245ea8" opacity="0.8"/>
+<circle cx="682.91" cy="262.14" r="4" fill="#ad461d" opacity="0.8"/>
+<circle cx="709.64" cy="263.07" r="4" fill="#ad461d" opacity="0.8"/>
+<line x1="285.444" y1="192" x2="285.444" y2="268" stroke="#172e46" stroke-width="1.7" stroke-dasharray="4 4"/>
+<text x="44" y="314" font-size="21" font-weight="600" text-anchor="start" fill="#172e46">中途推理 · 仅解码   /   54 个样本</text>
+<text x="393" y="314" font-size="20" font-weight="650" text-anchor="start" fill="#007660">中位数 78.8 ms</text>
+<line x1="78" y1="377" x2="786" y2="377" stroke="#d3dfeb" stroke-width="1" />
+<circle cx="258.69" cy="344.24" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="258.88" cy="345.47" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="268.85" cy="346.71" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="285.63" cy="347.95" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="285.70" cy="349.18" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="291.34" cy="350.42" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="299.15" cy="351.65" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="299.25" cy="352.89" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="299.34" cy="354.13" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="310.77" cy="355.36" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="310.96" cy="356.60" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="311.06" cy="357.84" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="311.22" cy="359.07" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="311.23" cy="360.31" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="316.64" cy="361.55" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="325.33" cy="362.78" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="325.39" cy="364.02" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="325.51" cy="365.25" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="325.54" cy="366.49" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="325.68" cy="367.73" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="329.97" cy="368.96" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="332.41" cy="370.20" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="332.54" cy="371.44" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="332.70" cy="372.67" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="332.78" cy="373.91" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="332.79" cy="375.15" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="332.83" cy="376.38" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="381.38" cy="377.62" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="381.57" cy="378.85" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="381.80" cy="380.09" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="382.00" cy="381.33" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="382.02" cy="382.56" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="382.38" cy="383.80" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="385.90" cy="385.04" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="386.03" cy="386.27" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="386.55" cy="387.51" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="386.86" cy="388.75" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="386.88" cy="389.98" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="387.02" cy="391.22" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="404.55" cy="392.45" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="404.61" cy="393.69" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="405.19" cy="394.93" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="405.22" cy="396.16" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="405.31" cy="397.40" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="411.39" cy="398.64" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="481.10" cy="399.87" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="481.13" cy="401.11" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="481.37" cy="402.35" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="488.08" cy="403.58" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="488.57" cy="404.82" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="488.60" cy="406.05" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="511.31" cy="407.29" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="511.50" cy="408.53" r="4" fill="#007660" opacity="0.8"/>
+<circle cx="511.50" cy="409.76" r="4" fill="#007660" opacity="0.8"/>
+<line x1="356.952" y1="339" x2="356.952" y2="415" stroke="#172e46" stroke-width="1.7" stroke-dasharray="4 4"/>
+<text x="420" y="499" font-size="19" font-weight="500" text-anchor="middle" fill="#455e76">每个点代表一个样本，纵向按时延排序。两组样本没有逐一配对。</text>
+</svg>

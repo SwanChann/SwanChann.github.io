@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 627" width="840" height="627" role="img" aria-labelledby="ttl desc" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="ttl">从「拉开抽屉」到关节目标</title><desc id="desc">上层可以由人或 Agent 指挥。下图以视觉操作任务为例。</desc>
+<rect x="0" y="0" width="840" height="627" rx="14" fill="#f7fafc"/>
+<text x="32" y="49" font-size="29" font-weight="700" text-anchor="start" fill="#172e46">从「拉开抽屉」到关节目标</text>
+<text x="32" y="85" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">上层可以由人或 Agent 指挥。下图以视觉操作任务为例。</text>
+<rect x="32" y="119" width="776" height="85" rx="10" fill="#e6effb"/>
+<text x="54" y="154" font-size="22" font-weight="700" text-anchor="start" fill="#245ea8">System 2</text>
+<text x="223" y="154" font-size="23" font-weight="650" text-anchor="start" fill="#172e46">选择技能和目标</text>
+<text x="223" y="186" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">例如，先靠近抽屉，再选中把手并下发拉开指令</text>
+<path d="M120 204v24m-7 -7 7 7 7 -7" fill="none" stroke="#455e76" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<rect x="32" y="233" width="776" height="102" rx="10" fill="#e6effb"/>
+<text x="54" y="273" font-size="22" font-weight="700" text-anchor="start" fill="#245ea8">System 1</text>
+<text x="223" y="270" font-size="23" font-weight="650" text-anchor="start" fill="#172e46">根据相机画面、身体状态与任务预测 80 步</text>
+<text x="223" y="307" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">1.6 秒动作计划，每步包含下列三部分</text>
+<path d="M418 335V355H153V375M418 355V375M418 355H684V375" fill="none" stroke="#455e76" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+<rect x="32" y="375" width="246" height="92" rx="10" fill="#e5f4ef"/>
+<text x="155" y="411" font-size="22" font-weight="700" text-anchor="middle" fill="#007660">运动  /  64 维</text>
+<text x="155" y="446" font-size="20" font-weight="500" text-anchor="middle" fill="#172e46">身体怎样动</text>
+<rect x="297" y="375" width="246" height="92" rx="10" fill="#e5f4ef"/>
+<text x="420" y="411" font-size="22" font-weight="700" text-anchor="middle" fill="#007660">意图  /  32 维</text>
+<text x="420" y="446" font-size="20" font-weight="500" text-anchor="middle" fill="#172e46">手脚在哪里接触</text>
+<rect x="562" y="375" width="246" height="92" rx="10" fill="#e5f4ef"/>
+<text x="685" y="411" font-size="22" font-weight="700" text-anchor="middle" fill="#007660">夹爪  /  2 维</text>
+<text x="685" y="446" font-size="20" font-weight="500" text-anchor="middle" fill="#172e46">左右开合宽度</text>
+<path d="M155 467V481H287V502m-7 -7 7 7 7 -7M420 467V481H287" fill="none" stroke="#455e76" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+<path d="M685 467V502m-7 -7 7 7 7 -7" fill="none" stroke="#455e76" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+<rect x="32" y="507" width="511" height="87" rx="8" fill="#e7edf4"/>
+<text x="54" y="543" font-size="22" font-weight="650" text-anchor="start" fill="#172e46">System 0    结合本体反馈跟踪</text>
+<text x="54" y="575" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">50 Hz 更新 29 个身体关节目标</text>
+<rect x="562" y="507" width="246" height="87" rx="8" fill="#e7edf4"/>
+<text x="685" y="558" font-size="22" font-weight="650" text-anchor="middle" fill="#172e46">双夹爪指令</text>
+</svg>

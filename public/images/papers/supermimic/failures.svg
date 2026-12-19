@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 475" width="840" height="475" role="img" aria-labelledby="ttl desc" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="ttl">失败的动作集中在哪里？</title><desc id="desc">表中后三列为失败条数  /  同一组 BONES-SEED 训练动作</desc>
+<rect x="0" y="0" width="840" height="475" rx="14" fill="#f7fafc"/>
+<text x="32" y="49" font-size="29" font-weight="700" text-anchor="start" fill="#172e46">失败的动作集中在哪里？</text>
+<text x="32" y="85" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">表中后三列为失败条数  /  同一组 BONES-SEED 训练动作</text>
+<text x="36" y="142" font-size="21" font-weight="500" text-anchor="start" fill="#455e76">动作组</text>
+<text x="293" y="142" font-size="21" font-weight="500" text-anchor="end" fill="#455e76">动作数</text>
+<text x="395" y="142" font-size="21" font-weight="600" text-anchor="middle" fill="#172e46">SONIC</text>
+<text x="568" y="142" font-size="21" font-weight="700" text-anchor="middle" fill="#007660">单卡 3 h</text>
+<text x="739" y="142" font-size="21" font-weight="700" text-anchor="middle" fill="#007660">双卡 9.8 h</text>
+<line x1="32" y1="165" x2="808" y2="165" stroke="#d3dfeb" stroke-width="1.4" />
+<text x="36" y="202" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">侧滚</text>
+<text x="293" y="202" font-size="22" font-weight="500" text-anchor="end" fill="#455e76">22</text>
+<rect x="325" y="171" width="140" height="46" rx="5" fill="#fbe2d4"/>
+<text x="395" y="202" font-size="24" font-weight="650" text-anchor="middle" fill="#ad461d">22</text>
+<rect x="498" y="171" width="140" height="46" rx="5" fill="#e8eff8"/>
+<text x="568" y="202" font-size="24" font-weight="650" text-anchor="middle" fill="#172e46">2</text>
+<rect x="669" y="171" width="140" height="46" rx="5" fill="#e5f4ef"/>
+<text x="739" y="202" font-size="24" font-weight="650" text-anchor="middle" fill="#007660">0</text>
+<line x1="32" y1="223" x2="808" y2="223" stroke="#d3dfeb" stroke-width="1.4" />
+<text x="36" y="260" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">翻腾</text>
+<text x="293" y="260" font-size="22" font-weight="500" text-anchor="end" fill="#455e76">44</text>
+<rect x="325" y="229" width="140" height="46" rx="5" fill="#fbe2d4"/>
+<text x="395" y="260" font-size="24" font-weight="650" text-anchor="middle" fill="#ad461d">44</text>
+<rect x="498" y="229" width="140" height="46" rx="5" fill="#e8eff8"/>
+<text x="568" y="260" font-size="24" font-weight="650" text-anchor="middle" fill="#172e46">1</text>
+<rect x="669" y="229" width="140" height="46" rx="5" fill="#e5f4ef"/>
+<text x="739" y="260" font-size="24" font-weight="650" text-anchor="middle" fill="#007660">0</text>
+<line x1="32" y1="281" x2="808" y2="281" stroke="#d3dfeb" stroke-width="1.4" />
+<text x="36" y="318" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">立定跳远</text>
+<text x="293" y="318" font-size="22" font-weight="500" text-anchor="end" fill="#455e76">24</text>
+<rect x="325" y="287" width="140" height="46" rx="5" fill="#fbe2d4"/>
+<text x="395" y="318" font-size="24" font-weight="650" text-anchor="middle" fill="#ad461d">15</text>
+<rect x="498" y="287" width="140" height="46" rx="5" fill="#e5f4ef"/>
+<text x="568" y="318" font-size="24" font-weight="650" text-anchor="middle" fill="#007660">0</text>
+<rect x="669" y="287" width="140" height="46" rx="5" fill="#e5f4ef"/>
+<text x="739" y="318" font-size="24" font-weight="650" text-anchor="middle" fill="#007660">0</text>
+<line x1="32" y1="339" x2="808" y2="339" stroke="#d3dfeb" stroke-width="1.4" />
+<text x="36" y="376" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">其他动作</text>
+<text x="293" y="376" font-size="22" font-weight="500" text-anchor="end" fill="#455e76">129,424</text>
+<rect x="325" y="345" width="140" height="46" rx="5" fill="#e8eff8"/>
+<text x="395" y="376" font-size="24" font-weight="650" text-anchor="middle" fill="#172e46">98</text>
+<rect x="498" y="345" width="140" height="46" rx="5" fill="#e8eff8"/>
+<text x="568" y="376" font-size="24" font-weight="650" text-anchor="middle" fill="#172e46">22</text>
+<rect x="669" y="345" width="140" height="46" rx="5" fill="#e5f4ef"/>
+<text x="739" y="376" font-size="24" font-weight="650" text-anchor="middle" fill="#007660">0</text>
+<line x1="32" y1="397" x2="808" y2="397" stroke="#d3dfeb" stroke-width="1.4" />
+<text x="36" y="434" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">全部</text>
+<text x="293" y="434" font-size="22" font-weight="500" text-anchor="end" fill="#455e76">129,514</text>
+<rect x="325" y="403" width="140" height="46" rx="5" fill="#e8eff8"/>
+<text x="395" y="434" font-size="24" font-weight="650" text-anchor="middle" fill="#172e46">179</text>
+<rect x="498" y="403" width="140" height="46" rx="5" fill="#e8eff8"/>
+<text x="568" y="434" font-size="24" font-weight="650" text-anchor="middle" fill="#172e46">25</text>
+<rect x="669" y="403" width="140" height="46" rx="5" fill="#e5f4ef"/>
+<text x="739" y="434" font-size="24" font-weight="650" text-anchor="middle" fill="#007660">0</text>
+</svg>

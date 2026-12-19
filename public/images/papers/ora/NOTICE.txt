@@ -1,0 +1,5 @@
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+figure-1-top-left-three-cubes.jpg
+Source: https://github.com/amazon-far/Ora/blob/c7198cb8c6ff0d595ae7601c99a8643bfa03511e/docs/media/figure-1-top-left-three-cubes.jpg
+Unmodified. Apache License 2.0 (LICENSE.txt).

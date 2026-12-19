@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 488" width="840" height="488" role="img" aria-labelledby="ttl desc" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="ttl">给同一套全身控制器换一种动作表示</title><desc id="desc">真机任务成功率  /  每项 10 或 20 次试验</desc>
+<rect x="0" y="0" width="840" height="488" rx="14" fill="#f7fafc"/>
+<text x="32" y="49" font-size="29" font-weight="700" text-anchor="start" fill="#172e46">给同一套全身控制器换一种动作表示</text>
+<text x="32" y="85" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">真机任务成功率  /  每项 10 或 20 次试验</text>
+<rect x="33" y="115" width="22" height="15" rx="3" fill="#7990ac"/>
+<text x="66" y="131" font-size="21" font-weight="550" text-anchor="start" fill="#455e76">直接预测 SMPL 姿态</text>
+<rect x="365" y="115" width="22" height="15" rx="3" fill="#007660"/>
+<text x="398" y="131" font-size="21" font-weight="600" text-anchor="start" fill="#007660">预测 FSQ 运动表示</text>
+<line x1="195" y1="164" x2="195" y2="437" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="195" y="465" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">0%</text>
+<line x1="328" y1="164" x2="328" y2="437" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="328" y="465" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">25%</text>
+<line x1="461" y1="164" x2="461" y2="437" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="461" y="465" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">50%</text>
+<line x1="594" y1="164" x2="594" y2="437" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="594" y="465" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">75%</text>
+<line x1="727" y1="164" x2="727" y2="437" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="727" y="465" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">100%</text>
+<text x="32" y="210" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">抓胡萝卜</text>
+<rect x="195" y="179" width="319.20" height="19" rx="3" fill="#7990ac"/>
+<text x="523.2" y="196" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">60%</text>
+<rect x="195" y="210" width="399.00" height="19" rx="3" fill="#007660"/>
+<text x="603" y="227" font-size="20" font-weight="700" text-anchor="start" fill="#007660">75%</text>
+<text x="32" y="302" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">脚踩垃圾桶</text>
+<rect x="195" y="271" width="106.40" height="19" rx="3" fill="#7990ac"/>
+<text x="310.4" y="288" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">20%</text>
+<rect x="195" y="302" width="372.40" height="19" rx="3" fill="#007660"/>
+<text x="576.4000000000001" y="319" font-size="20" font-weight="700" text-anchor="start" fill="#007660">70%</text>
+<text x="32" y="394" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">把罐子扔进桶</text>
+<rect x="195" y="363" width="0.00" height="19" rx="3" fill="#7990ac"/>
+<text x="204" y="380" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">0%</text>
+<rect x="195" y="394" width="319.20" height="19" rx="3" fill="#007660"/>
+<text x="523.2" y="411" font-size="20" font-weight="700" text-anchor="start" fill="#007660">60%</text>
+</svg>

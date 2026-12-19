@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 396" width="840" height="396" role="img" aria-labelledby="ttl desc" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="ttl">全局目标的收益集中在长轨迹上</title><desc id="desc">仿真地形通过率  /  System 0 直接读取参考动作</desc>
+<rect x="0" y="0" width="840" height="396" rx="14" fill="#f7fafc"/>
+<text x="32" y="49" font-size="29" font-weight="700" text-anchor="start" fill="#172e46">全局目标的收益集中在长轨迹上</text>
+<text x="32" y="85" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">仿真地形通过率  /  System 0 直接读取参考动作</text>
+<rect x="33" y="115" width="22" height="15" rx="3" fill="#7990ac"/>
+<text x="66" y="131" font-size="21" font-weight="550" text-anchor="start" fill="#455e76">局部动作</text>
+<rect x="365" y="115" width="22" height="15" rx="3" fill="#007660"/>
+<text x="398" y="131" font-size="21" font-weight="600" text-anchor="start" fill="#007660">加入全局目标</text>
+<line x1="195" y1="164" x2="195" y2="345" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="195" y="373" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">0%</text>
+<line x1="328" y1="164" x2="328" y2="345" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="328" y="373" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">25%</text>
+<line x1="461" y1="164" x2="461" y2="345" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="461" y="373" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">50%</text>
+<line x1="594" y1="164" x2="594" y2="345" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="594" y="373" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">75%</text>
+<line x1="727" y1="164" x2="727" y2="345" stroke="#d3dfeb" stroke-width="1.5" />
+<text x="727" y="373" font-size="18" font-weight="400" text-anchor="middle" fill="#455e76">100%</text>
+<text x="32" y="210" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">全部 39,262 条</text>
+<rect x="195" y="179" width="519.76" height="19" rx="3" fill="#7990ac"/>
+<text x="723.764" y="196" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">97.7%</text>
+<rect x="195" y="210" width="528.28" height="19" rx="3" fill="#007660"/>
+<text x="732.2760000000001" y="227" font-size="20" font-weight="700" text-anchor="start" fill="#007660">99.3%</text>
+<text x="32" y="302" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">长轨迹 1,024 条</text>
+<rect x="195" y="271" width="161.20" height="19" rx="3" fill="#7990ac"/>
+<text x="365.196" y="288" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">30.3%</text>
+<rect x="195" y="302" width="411.24" height="19" rx="3" fill="#007660"/>
+<text x="615.236" y="319" font-size="20" font-weight="700" text-anchor="start" fill="#007660">77.3%</text>
+</svg>

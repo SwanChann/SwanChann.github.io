@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 625" width="840" height="625" role="img" aria-labelledby="ttl desc" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="ttl">同一批仿真数据，两种用法</title><desc id="desc">8 步用于学习动力学，32 步用于优化动作。</desc>
+<rect x="0" y="0" width="840" height="625" rx="14" fill="#f7fafc"/>
+<text x="32" y="49" font-size="29" font-weight="700" text-anchor="start" fill="#172e46">同一批仿真数据，两种用法</text>
+<text x="32" y="85" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">8 步用于学习动力学，32 步用于优化动作。</text>
+<rect x="32" y="119" width="776" height="91" rx="10" fill="#e6effb"/>
+<text x="54" y="157" font-size="23" font-weight="700" text-anchor="start" fill="#245ea8">01   采样</text>
+<text x="212" y="156" font-size="23" font-weight="600" text-anchor="start" fill="#172e46">当前策略在物理仿真器中执行动作</text>
+<text x="212" y="188" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">把状态、实际动作和环境参数存入回放池</text>
+<rect x="32" y="231" width="776" height="91" rx="10" fill="#e5f4ef"/>
+<text x="54" y="269" font-size="23" font-weight="700" text-anchor="start" fill="#007660">02   拟合</text>
+<text x="212" y="268" font-size="23" font-weight="600" text-anchor="start" fill="#172e46">沿日志动作预测 8 步，更新世界模型</text>
+<text x="212" y="299" font-size="20" font-weight="500" text-anchor="start" fill="#455e76">预测误差用于修正模型参数</text>
+<rect x="32" y="343" width="776" height="209" rx="10" fill="#e9eef5"/>
+<text x="54" y="382" font-size="23" font-weight="700" text-anchor="start" fill="#245ea8">03   优化</text>
+<text x="212" y="382" font-size="23" font-weight="600" text-anchor="start" fill="#172e46">冻结模型权重，用新动作向前展开 32 步</text>
+<text x="63" y="446" font-size="23" font-weight="700" text-anchor="start" fill="#245ea8">策略</text>
+<path d="M127 438H201m-9 -7 9 7 -9 7" fill="none" stroke="#455e76" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<text x="222" y="446" font-size="23" font-weight="600" text-anchor="start" fill="#455e76">动作</text>
+<path d="M286 438H353m-9 -7 9 7 -9 7" fill="none" stroke="#455e76" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<text x="371" y="446" font-size="23" font-weight="700" text-anchor="start" fill="#007660">世界模型</text>
+<path d="M481 438H547m-9 -7 9 7 -9 7" fill="none" stroke="#455e76" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<text x="567" y="446" font-size="22" font-weight="600" text-anchor="start" fill="#172e46">逐步奖励 + 末端价值</text>
+<path d="M675 462V490H87V465m-8 9 8 -9 8 9" fill="none" stroke="#ad461d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<text x="418" y="529" font-size="21" font-weight="600" text-anchor="middle" fill="#ad461d">回报的梯度沿时间反传，更新策略</text>
+<text x="420" y="594" font-size="21" font-weight="500" text-anchor="middle" fill="#455e76">下一轮用更新后的策略重新采样</text>
+</svg>
