@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="546" viewBox="0 0 900 546" role="img" aria-labelledby="chart-title chart-desc" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="chart-title">GDPx 综合得分  /  2026 年 12 月 21 日</title>
+<desc id="chart-desc">11 个领域等权平均，选取八款模型。每个任务取三次尝试的平均分。</desc>
+<rect x="0" y="0" width="900" height="546" fill="#f5f9fb" rx="16" stroke="none"/>
+<text x="34" y="49" fill="#1c3548" font-size="29" font-weight="700" text-anchor="start">GDPx 综合得分  /  2026 年 12 月 21 日</text>
+<text x="34" y="86" fill="#536779" font-size="21" font-weight="500" text-anchor="start">11 个领域  ·  206 项任务  ·  每项 3 次尝试</text>
+<line x1="304" y1="111" x2="304" y2="481" stroke="#cfdee5" stroke-width="1" stroke-dasharray="none"/>
+<text x="304" y="515" fill="#536779" font-size="19" font-weight="500" text-anchor="middle">0%</text>
+<line x1="433" y1="111" x2="433" y2="481" stroke="#cfdee5" stroke-width="1" stroke-dasharray="none"/>
+<text x="433" y="515" fill="#536779" font-size="19" font-weight="500" text-anchor="middle">10%</text>
+<line x1="562" y1="111" x2="562" y2="481" stroke="#cfdee5" stroke-width="1" stroke-dasharray="none"/>
+<text x="562" y="515" fill="#536779" font-size="19" font-weight="500" text-anchor="middle">20%</text>
+<line x1="691" y1="111" x2="691" y2="481" stroke="#cfdee5" stroke-width="1" stroke-dasharray="none"/>
+<text x="691" y="515" fill="#536779" font-size="19" font-weight="500" text-anchor="middle">30%</text>
+<line x1="820" y1="111" x2="820" y2="481" stroke="#cfdee5" stroke-width="1" stroke-dasharray="none"/>
+<text x="820" y="515" fill="#536779" font-size="19" font-weight="500" text-anchor="middle">40%</text>
+<text x="32" y="142" fill="#1c3548" font-size="21" font-weight="600" text-anchor="start">GPT-Ada</text>
+<rect x="304" y="122" width="433.44" height="25" fill="#00715d" rx="4" stroke="none"/>
+<text x="748.44" y="142" fill="#00715d" font-size="21" font-weight="650" text-anchor="start">33.6%</text>
+<text x="32" y="188" fill="#1c3548" font-size="21" font-weight="600" text-anchor="start">GPT-6.3 Astra</text>
+<rect x="304" y="168" width="377.97" height="25" fill="#2259a4" rx="4" stroke="none"/>
+<text x="692.97" y="188" fill="#2259a4" font-size="21" font-weight="650" text-anchor="start">29.3%</text>
+<text x="32" y="234" fill="#1c3548" font-size="21" font-weight="600" text-anchor="start">Claude Fable 5.2</text>
+<rect x="304" y="214" width="211.56" height="25" fill="#829aaa" rx="4" stroke="none"/>
+<text x="526.56" y="234" fill="#1c3548" font-size="21" font-weight="650" text-anchor="start">16.4%</text>
+<text x="32" y="280" fill="#1c3548" font-size="21" font-weight="600" text-anchor="start">Claude Opus 5.5</text>
+<rect x="304" y="260" width="153.51" height="25" fill="#829aaa" rx="4" stroke="none"/>
+<text x="468.51" y="280" fill="#1c3548" font-size="21" font-weight="650" text-anchor="start">11.9%</text>
+<text x="32" y="326" fill="#1c3548" font-size="21" font-weight="600" text-anchor="start">Gemini 4 Neon</text>
+<rect x="304" y="306" width="130.29" height="25" fill="#829aaa" rx="4" stroke="none"/>
+<text x="445.28999999999996" y="326" fill="#1c3548" font-size="21" font-weight="650" text-anchor="start">10.1%</text>
+<text x="32" y="372" fill="#1c3548" font-size="21" font-weight="600" text-anchor="start">Qwen 4 Max</text>
+<rect x="304" y="352" width="95.46" height="25" fill="#829aaa" rx="4" stroke="none"/>
+<text x="410.46" y="372" fill="#1c3548" font-size="21" font-weight="650" text-anchor="start">7.4%</text>
+<text x="32" y="418" fill="#1c3548" font-size="19" font-weight="600" text-anchor="start">DeepSeek 4.1 Flash 1214</text>
+<rect x="304" y="398" width="83.85" height="25" fill="#829aaa" rx="4" stroke="none"/>
+<text x="398.85" y="418" fill="#1c3548" font-size="21" font-weight="650" text-anchor="start">6.5%</text>
+<text x="32" y="464" fill="#1c3548" font-size="21" font-weight="600" text-anchor="start">Kimi K3.1 Pro</text>
+<rect x="304" y="444" width="81.27" height="25" fill="#829aaa" rx="4" stroke="none"/>
+<text x="396.27" y="464" fill="#1c3548" font-size="21" font-weight="650" text-anchor="start">6.3%</text>
+</svg>
