@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="t d">
+<title id="t">12月24日 AI 进展图解</title><desc id="d">三项不同类型的进展，不是性能横向比较。GLM开放权重，INTACT-Zero真机展示，Isaac Lab后端迁移。</desc>
+<rect width="1100" height="520" rx="24" fill="#f6f5f0"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#24343b">
+<text x="48" y="57" font-size="30" font-weight="bold">2026.12.24 · AI 进展图解</text>
+<text x="48" y="88" font-size="17" fill="#536b70">开放权重、低成本机器人策略与独立仿真后端</text>
+<g stroke="#d2ddd7" stroke-width="1.5"><rect x="48" y="112" width="322" height="338" rx="15" fill="#e8f1ed"/><rect x="389" y="112" width="322" height="338" rx="15" fill="#fffdf7"/><rect x="730" y="112" width="322" height="338" rx="15" fill="#e8f1ed"/></g>
+<g font-size="19" font-weight="bold"><text x="72" y="150">01 · GLM-5.4</text><text x="413" y="150">02 · INTACT-Zero</text><text x="754" y="150">03 · Isaac Lab</text></g>
+<g font-size="40" font-weight="bold" fill="#28676c"><text x="72" y="210">754B</text><text x="413" y="210">~18M</text><text x="754" y="210">Kitless</text></g>
+<g font-size="18"><text x="72" y="241">约 780 GB 权重文件</text><text x="413" y="241">每任务 500–1,000 条轨迹</text><text x="754" y="241">主分支后端迁移</text></g>
+<g fill="none" stroke="#3f787b" stroke-width="2"><rect x="86" y="280" width="113" height="54" rx="8"/><rect x="227" y="280" width="112" height="54" rx="8"/><path d="M199 307H227M289 334V357H142V334"/><path d="M217 301L227 307L217 313M136 344L142 334L148 344"/><rect x="430" y="280" width="112" height="54" rx="8"/><rect x="571" y="280" width="112" height="54" rx="8"/><path d="M542 307H571M561 301L571 307L561 313"/><rect x="770" y="280" width="242" height="44" rx="8"/><path d="M891 324V345M819 345H965M819 345V367M965 345V367"/></g>
+<g font-size="17" text-anchor="middle"><text x="142" y="313">共享层</text><text x="283" y="313">再计算</text><text x="486" y="313">仿真数据</text><text x="627" y="313">真机展示</text><text x="891" y="308">Isaac Lab</text><text x="819" y="388">OVPhysX</text><text x="965" y="388">Newton</text></g>
+<g font-size="16" fill="#536b70"><text x="72" y="414">开放权重 ≠ 小显存部署</text><text x="413" y="414">团队披露，非独立成功率</text><text x="754" y="414">代码合并 ≠ 新正式版本</text></g>
+<text x="48" y="487" fill="#536b70" font-size="16">编辑示意图 · 数字来自各项目披露，仅描述不同事件，不用于横向性能比较。</text>
+</g></svg>
