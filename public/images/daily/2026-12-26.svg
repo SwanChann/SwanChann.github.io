@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650"><rect width="1200" height="650" fill="#f8f6f0"/><g font-family="Noto Sans CJK SC, sans-serif" fill="#233a35"><text x="52" y="55" font-size="22" font-weight="bold" letter-spacing="2">AI DAILY / 2026.12.26</text><text x="52" y="112" font-size="38" font-weight="bold">从语言规划到可验证的物理动作</text><text x="52" y="148" font-size="20" fill="#54645e">Versal / VersalScope 概念图 · 非厂商原图</text>
+<g stroke="#8a9a91" stroke-width="2" fill="#ffffff"><rect x="52" y="200" width="310" height="125" rx="18"/><rect x="445" y="200" width="310" height="125" rx="18"/><rect x="838" y="200" width="310" height="125" rx="18"/></g>
+<g font-size="26" font-weight="bold"><text x="76" y="245">上层：任务规划</text><text x="469" y="245">下层：动作接口</text><text x="862" y="245">执行：机器人</text></g><g font-size="20"><text x="76" y="286">自然语言 / 纠错</text><text x="469" y="286">双摄 TCP / Policy</text><text x="862" y="286">控制 / 状态反馈</text></g>
+<g stroke="#4b7665" stroke-width="4" fill="none"><path d="M370 262H432l-14 -9m14 9l-14 9"/><path d="M763 262H825l-14 -9m14 9l-14 9"/></g>
+<rect x="52" y="368" width="1096" height="220" rx="20" fill="#e9eee7"/><text x="76" y="410" font-size="26" font-weight="bold">独立评估：相同场景，改变指令</text>
+<rect x="77" y="437" width="350" height="112" rx="12" fill="#fff"/><text x="98" y="474" font-size="22">顺时针 / 逆时针</text><text x="98" y="514" font-size="19" fill="#53645e">保持初始状态不变</text>
+<rect x="455" y="437" width="317" height="112" rx="12" fill="#fff"/><text x="476" y="474" font-size="22">IF：指令遵循</text><text x="476" y="514" font-size="19" fill="#53645e">方向 / 对象 / 禁止行为</text>
+<rect x="799" y="437" width="324" height="112" rx="12" fill="#fff"/><text x="820" y="474" font-size="22">SR：物理完成</text><text x="820" y="514" font-size="19" fill="#53645e">终态 / 稳定性 / 释放</text>
+<text x="52" y="626" font-size="17" fill="#63766d">编辑示意：依据公开 Versal 与 VersalScope 文档绘制；不是实测数据或性能保证。</text></g></svg>
