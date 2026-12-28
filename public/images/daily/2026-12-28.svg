@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="1200" height="650" rx="24" fill="#f7f5ef"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#172b32">
+<text x="52" y="64" font-size="24" font-weight="700" fill="#407b78">AI 发展日报  /  2026.12.28</text>
+<text x="52" y="120" font-size="42" font-weight="700">Genesis：接触密集场景仿真单步耗时</text>
+<text x="52" y="160" font-size="22" fill="#52646b">RTX PRO 6000 · FP32 · 1024 并行环境（Go2 为 8000 环境）</text>
+<rect x="52" y="187" width="22" height="16" rx="4" fill="#a7bcb8"/><text x="85" y="202" font-size="20">优化前</text>
+<rect x="188" y="187" width="22" height="16" rx="4" fill="#187b78"/><text x="221" y="202" font-size="20">优化后</text>
+<text x="52" y="270" font-size="23" font-weight="600">螺母旋合</text><rect x="290" y="240" width="119.28" height="24" rx="5" fill="#a7bcb8"/><text x="419.28" y="260" font-size="20">4.97 ms</text><rect x="290" y="271" width="44.88" height="24" rx="5" fill="#187b78"/><text x="344.88" y="291" font-size="20">1.87 ms</text>
+<text x="52" y="348" font-size="23" font-weight="600">双臂旋合</text><rect x="290" y="318" width="648" height="24" rx="5" fill="#a7bcb8"/><text x="948" y="338" font-size="20">27.00 ms</text><rect x="290" y="349" width="307.20000000000005" height="24" rx="5" fill="#187b78"/><text x="607.2" y="369" font-size="20">12.80 ms</text>
+<text x="52" y="426" font-size="23" font-weight="600">Franka + 方块</text><rect x="290" y="396" width="39.12" height="24" rx="5" fill="#a7bcb8"/><text x="339.12" y="416" font-size="20">1.63 ms</text><rect x="290" y="427" width="14.399999999999999" height="24" rx="5" fill="#187b78"/><text x="314.4" y="447" font-size="20">0.60 ms</text>
+<text x="52" y="504" font-size="23" font-weight="600">Go2</text><rect x="290" y="474" width="31.92" height="24" rx="5" fill="#a7bcb8"/><text x="331.92" y="494" font-size="20">1.33 ms</text><rect x="290" y="505" width="31.92" height="24" rx="5" fill="#187b78"/><text x="331.92" y="525" font-size="20">1.33 ms</text>
+<line x1="52" y1="570" x2="1148" y2="570" stroke="#b5c6c0"/>
+<text x="52" y="605" font-size="20" fill="#52646b">来源：Genesis GitHub PR #4238（项目方测试）；单步耗时不等于端到端训练速度。</text>
+</g></svg>
