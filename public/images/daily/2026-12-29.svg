@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<rect width="1200" height="660" rx="24" fill="#f7f5ef"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#172b32">
+<text x="52" y="62" font-size="24" font-weight="700" fill="#407b78">AI 发展日报 / 2026.12.29</text>
+<text x="52" y="119" font-size="40" font-weight="700">DM1-Flash：真机成功率与产出并非同一指标</text>
+<text x="52" y="160" font-size="22" fill="#52646b">178 项任务 · 534 次试验 / 模型 · 项目方内部评测</text>
+<rect x="52" y="196" width="532" height="350" rx="18" fill="#fff"/><rect x="616" y="196" width="532" height="350" rx="18" fill="#fff"/>
+<text x="78" y="237" font-size="24" font-weight="700">完整任务成功率</text><text x="642" y="237" font-size="24" font-weight="700">每小时成功数（含失败耗时）</text>
+<text x="78" y="276" font-size="20" font-weight="600">DM1-Flash</text><rect x="78" y="285" width="264.264" height="28" rx="5" fill="#187b78"/><text x="352.264" y="307" font-size="20">62.92%</text><text x="642" y="276" font-size="20" font-weight="600">DM1-Flash</text><rect x="642" y="285" width="372.9" height="28" rx="5" fill="#187b78"/><text x="1024.9" y="307" font-size="20">24.86</text>
+<text x="78" y="361" font-size="20" font-weight="600">Skydive</text><rect x="78" y="370" width="143.93400000000003" height="28" rx="5" fill="#98a9ae"/><text x="231.93400000000003" y="392" font-size="20">34.27%</text><text x="642" y="361" font-size="20" font-weight="600">Skydive</text><rect x="642" y="370" width="59.1" height="28" rx="5" fill="#98a9ae"/><text x="711.1" y="392" font-size="20">3.94</text>
+<text x="78" y="446" font-size="20" font-weight="600">GPT-6.3 Astra</text><rect x="78" y="455" width="311.472" height="28" rx="5" fill="#627e86"/><text x="399.472" y="477" font-size="20">74.16%</text><text x="642" y="446" font-size="20" font-weight="600">GPT-6.3 Astra</text><rect x="642" y="455" width="33.9" height="28" rx="5" fill="#627e86"/><text x="685.9" y="477" font-size="20">2.26</text>
+<text x="52" y="585" font-size="20" fill="#52646b">来源：Dexmal 技术报告表 1 / 图 10，结果未独立复现；模型终止协议存在差异。</text>
+<text x="52" y="616" font-size="20" fill="#52646b">每小时成功数按全部试验耗时计算，不是动作控制频率或单次推理时延。</text>
+</g></svg>
