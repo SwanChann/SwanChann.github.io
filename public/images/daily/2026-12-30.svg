@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<rect width="1200" height="640" rx="28" fill="#f7f5ef"/><g font-family="Noto Sans CJK SC, sans-serif" fill="#172d34">
+<text x="55" y="68" font-size="35" font-weight="bold">Gamma-Zero｜泛化才是真正的考验</text>
+<text x="55" y="108" font-size="21" fill="#57666a">LocoManiLab 仿真评测 · 项目方数据 · 2026-12-30 AI 日报</text>
+<g font-size="24" font-weight="bold"><text x="55" y="200">已见任务</text><text x="55" y="319">未见任务</text><text x="55" y="438">未见场景</text></g>
+<g font-size="19" fill="#57666a"><text x="55" y="230">100 项</text><text x="55" y="349">123 项</text><text x="55" y="468">11 项</text></g>
+<g fill="#e2e6e1"><rect x="260" y="174" width="780" height="60" rx="12"/><rect x="260" y="293" width="780" height="60" rx="12"/><rect x="260" y="412" width="780" height="60" rx="12"/></g>
+<rect x="260" y="174" width="663.78" height="60" rx="12" fill="#176d65"/><rect x="260" y="293" width="183.3" height="60" rx="12" fill="#df9b44"/><rect x="260" y="412" width="99.06" height="60" rx="12" fill="#b46a49"/>
+<g font-size="27" font-weight="bold"><text x="1060" y="212">85.1%</text><text x="1060" y="331">23.5%</text><text x="1060" y="450">12.7%</text></g>
+<path d="M260 506 H1040" stroke="#899797" stroke-width="1.5"/><g font-size="18" fill="#57666a"><text x="260" y="534">0%</text><text x="634" y="534">50%</text><text x="1000" y="534">100%</text></g>
+<text x="55" y="574" font-size="19">234 项任务总体 49.3% · 关闭域随机化 · 不代表真机或零样本全身操作的成功率</text>
+<text x="55" y="605" font-size="17" fill="#57666a">来源：Gamma-Robot/Gamma-Zero 官方 README 评测表；原创编辑图解</text></g></svg>
